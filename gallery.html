@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Галерея - Мій шлях у Front-end</title>
+
+    <style>
+        body {
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            font-family: sans-serif;
+        }
+
+        header, footer {
+            background-color:#0B3549;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        a {
+            text-decoration: none;
+        }
+        nav {
+            background-color:#0B3549; 
+            border-bottom: 4px solid #5C8497;
+        }
+        nav ul {
+            display: flex;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+        }
+        nav li {
+            width: 100px;
+        }
+        nav a {
+            display: block;
+            line-height: 4em; 
+            color:#D1DCE5;
+            font-weight: bold;
+            text-align: center;
+        }
+        nav li a:hover {
+            color:white;
+            background-color:#5C8497;
+        }
+
+        .container {
+            border: grey solid;
+            background-color:#36657C;
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+            color: white;
+        }
+
+        .gallery-section {
+            text-align: center;
+            margin-bottom: 60px;
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        .gallery-section img {
+            border: 3px solid white;
+            margin: 10px;
+            border-radius: 5px;
+            background-color: white;
+            transition: transform 0.3s;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .gallery-section img:hover {
+            transform: scale(1.05);
+        }
+
+        .section-description {
+            margin-top: 20px;
+            padding: 0 20px;
+            line-height: 1.8;
+            text-align: justify;
+            font-size: 1.05em;
+        }
+
+        .intro-text, .outro-text {
+            text-align: center;
+            max-width: 850px;
+            margin-bottom: 40px;
+            line-height: 1.8;
+        }
+
+        footer {
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Галерея навчальних етапів</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        
+        <div class="intro-text">
+            <h2>Мій шлях у візуалізації</h2>
+            <p>Ласкаво просимо до моєї творчої галереї! Ця сторінка — це візуальний звіт мого навчання та професійного зростання у світі веб-розробки. Тут зібрані ключові технології, які я вже опанувала, та амбітні цілі, до яких я прагну. Кожна іконка символізує окремий етап моєї роботи: від написання першого тегу до створення складних адаптивних інтерфейсів. Запрошую вас ознайомитися з моїм технологічним стеком та баченням сучасного інтернету, де кожен елемент має своє важливе значение.</p>
+        </div>
+
+        <div class="gallery-section">
+            <h3>Веб-стандарти</h3>
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" width="250" height="180" alt="HTML">
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" width="250" height="180" alt="CSS">
+            
+            <div class="section-description">
+                <p>HTML5 та CSS3 є справжнім фундаментом моєї діяльності. Я ретельно вивчаю принципи побудови семантичної розмітки, адже це запорука того, що сайт буде доступним для всіх користувачів та правильно індексуватиметься пошуковими роботами. CSS3 дозволяє мені втілювати найсміливіші дизайнерські ідеї, керуючи колірними палітрами, типографікою та складними візуальними ефектами. Робота з цими стандартами вимагає уваги до деталей, але саме вони закладають основу для створення якісного продукту, який працює стабільно та виглядає сучасно.</p>
+            </div>
+        </div>
+
+        <div class="gallery-section">
+            <h3>Елементи дизайну та верстки</h3>
+           
+            <img src="https://cdn-icons-png.flaticon.com/512/5968/5968322.png" width="230" height="170" alt="Responsive">
+            <img src="https://cdn-icons-png.flaticon.com/512/2970/2970785.png" width="230" height="170" alt="Design">
+            <img src="https://cdn-icons-png.flaticon.com/512/1055/1055685.png" width="230" height="170" alt="Code">
+            
+            <div class="section-description">
+                <p>Створення сучасного сайту неможливе без розуміння адаптивності (Responsive Design). Я прагну, щоб мої проєкти однаково бездоганно виглядали як на великих моніторах, так і на компактних екранах смартфонів. Особливу увагу я приділяю системі Flexbox, яка допомагає будувати гнучкі макети. Окрім технічного коду, я використовую професійні інструменти для підбору гармонійних кольорів, щоб інтерфейс був приємним для ока. Чистота коду та логіка побудови кожного елемента — це мої головні критерії якості, які допомагають робити інтернет зручнішим для кожної людини.</p>
+            </div>
+        </div>
+
+        <div class="gallery-section">
+            <h3>Майбутній розвиток</h3>
+            <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" width="250" height="180" alt="JS">
+            <img src="https://cdn-icons-png.flaticon.com/512/919/919837.png" width="250" height="180" alt="Git">
+            
+            <div class="section-description">
+                <p>Мої плани на майбутнє включають глибоке занурення в інтерактивність за допомогою мови програмування JavaScript. Це дозволить мені створювати живі інтерфейси, які миттєво реагують на дії користувача. Також я планую освоїти Git — інструмент, який є стандартом у професійній розробці для контролю версій та командної роботи. Я вірю, що успіх у сфері Front-end залежить від постійного навчання та готовності до експериментів, тому я ставлю перед собою високу планку та впевнено йду до мети стати висококласним спеціалістом.</p>
+            </div>
+        </div>
+
+        <div class="outro-text">
+            <p>Дякую за перегляд моєї галереї! Це лише початок мого великого шляху у світі технологій. Я продовжуватиму вдосконалювати свої навички, щоб кожен мій наступний проєкт був ще кращим, швидшим та кориснішим. Моя мета — робити інтернет естетично привабливим та функціональним простором для кожного користувача.</p>
+        </div>
+
+    </div>
+
+    <div style="text-align: center; margin: 20px 0;">
+        <a href="index.html" style="background-color: #5C8497; color: white; padding: 10px 20px; border: 2px solid white; display: inline-block;">
+            Повернутися на головну
+        </a>
+    </div>
+
+    <footer>
+        <p> 2026 | Створено ученицею 10-А класу Хомін Ангеліною</p>
+    </footer>
+
+</body>
+</html>
